@@ -13,7 +13,7 @@ I connect AI, databases and apps to automate processes, and I fix and stabilize 
 
 ## Featured projects
 
-> The three demonstration projects below are personal demonstration projects built by me. They are being published and their code will appear in each repository.
+> The three projects below are personal demonstration projects built by me. They are already published, and each repository includes the code, automated tests, and real screenshots of the app.
 
 | Project | Stack | What it shows |
 |---|---|---|
